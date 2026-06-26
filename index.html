@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="المصرية الدولية للكيماويات والدهانات الحديثة — دهانات جرافيتو أكريليك، محارة جاهزة ملونة، ومواد تشطيب أسمنتية بجودة معيارية. تميز بلا حدود.">
+  <meta name="keywords" content="دهانات، جرافيتو، أكريليك، محارة جاهزة، مواد أسمنتية، المصرية الدولية، كيماويات، دهانات حديثة، Al-Masria International">
+  <title>المصرية الدولية | Al-Masria International</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="8" width="32" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 16h32M12 8V32M28 8V32" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="logo__text" data-i18n="companyNameShort">المصرية الدولية</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link" data-i18n="nav.about">من نحن</a></li>
+          <li><a href="#products" class="nav__link" data-i18n="nav.products">المنتجات</a></li>
+          <li><a href="#colors" class="nav__link" data-i18n="nav.colors">الألوان</a></li>
+          <li><a href="#calculator" class="nav__link" data-i18n="nav.calculator">الحاسبة</a></li>
+          <li><a href="#brands" class="nav__link" data-i18n="nav.brands">العلامات</a></li>
+          <li><a href="#booking" class="nav__link" data-i18n="nav.booking">طلب عرض</a></li>
+          <li><a href="#faq" class="nav__link" data-i18n="nav.faq">الأسئلة</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">تواصل</a></li>
+        </ul>
+        <!-- Mobile menu — contact phones -->
+        <div class="nav-contact" id="navContact" aria-label="Contact phones"></div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header-phones" id="headerPhones" aria-label="Contact phones"></div>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="ar" aria-pressed="true">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero — Al-Masria International -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <span class="hero__badge hero__badge--slogan" data-i18n="slogan">تميز بلا حدود</span>
+        <h1 class="hero__title" data-i18n="companyNameFull">المصرية الدولية للكيماويات والدهانات الحديثة</h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">رواد في مجال الكيماويات والدهانات الحديثة — دهانات جرافيتو أكريليك، محارة جاهزة ملونة، ومواد تشطيب أسمنتية بجودة عالية.</p>
+        <div class="hero__actions">
+          <a href="#products" class="btn btn--primary" data-i18n="hero.btnProducts">عرض المنتجات</a>
+          <a href="#contact" class="btn btn--outline" data-i18n="hero.btnContact">تواصل معنا</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">2+</span>
+            <span class="hero__stat-label" data-i18n="hero.statProducts">منتج رئيسي</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">8+</span>
+            <span class="hero__stat-label" data-i18n="hero.statBranches">مناطق بيع</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">5135</span>
+            <span class="hero__stat-label" data-i18n="hero.statQuality">معيار مصري</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About — Company info -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="about.tag">من نحن</span>
+          <h2 class="section__title" data-i18n="about.title">المصرية الدولية للكيماويات والدهانات الحديثة</h2>
+          <p class="section__desc" data-i18n="about.desc">شركة متخصصة في الكيماويات والدهانات الحديثة ومواد التشطيب الأسمنتية.</p>
+        </div>
+        <div class="about-grid" id="aboutGrid"></div>
+      </div>
+    </section>
+
+    <!-- Products — GRAFITTO & Ready Plaster -->
+    <section class="section section--alt" id="products">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="products.tag">منتجاتنا</span>
+          <h2 class="section__title" data-i18n="products.title">دهانات ومواد تشطيب عالية الجودة</h2>
+          <p class="section__desc" data-i18n="products.desc">اكتشف منتجاتنا الرئيسية مع المواصفات الفنية وطرق التطبيق.</p>
+        </div>
+        <div class="products-list" id="productsList"></div>
+      </div>
+    </section>
+
+    <!-- Brand identities — text placeholders until logo files are added -->
+    <section class="section" id="brands">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="brands.tag">هويتنا التجارية</span>
+          <h2 class="section__title" data-i18n="brands.title">علاماتنا التجارية</h2>
+          <p class="section__desc" data-i18n="brands.desc">هويات العلامة التجارية المعتمدة — يمكن استبدال النصوص بملفات الشعار لاحقاً.</p>
+        </div>
+        <div class="brands-grid" id="brandsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Color Catalog -->
+    <section class="section section--alt" id="colors">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="colors.tag">كتالوج الألوان</span>
+          <h2 class="section__title" data-i18n="colors.title">اختر لون واجهتك</h2>
+          <p class="section__desc" data-i18n="colors.desc">انقر على أي لون لتحديده. يمكنك مشاركة اختيارك عند طلب عرض السعر.</p>
+        </div>
+        <div class="color-selected" id="colorSelected" hidden>
+          <span data-i18n="colors.selected">اللون المحدد:</span>
+          <strong id="selectedColorName">—</strong>
+          <span class="color-selected__code" id="selectedColorCode"></span>
+        </div>
+        <div class="colors-grid" id="colorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="calculator.tag">تقدير التكلفة</span>
+          <h2 class="section__title" data-i18n="calculator.title">حاسبة تكلفة المحارة الجاهزة</h2>
+          <p class="section__desc" data-i18n="calculator.desc">أدخل أبعاد الواجهة وعدد الأدوار للحصول على تقدير تقريبي للمساحة والتكلفة.</p>
+        </div>
+        <div class="calculator">
+          <form class="calculator__form" id="calculatorForm">
+            <div class="form-group">
+              <label for="calcWidth" data-i18n="calculator.width">العرض (متر)</label>
+              <input type="number" id="calcWidth" min="1" step="0.1" value="10" required>
+            </div>
+            <div class="form-group">
+              <label for="calcHeight" data-i18n="calculator.height">الارتفاع (متر)</label>
+              <input type="number" id="calcHeight" min="1" step="0.1" value="3" required>
+            </div>
+            <div class="form-group">
+              <label for="calcFloors" data-i18n="calculator.floors">عدد الأدوار</label>
+              <input type="number" id="calcFloors" min="1" step="1" value="1" required>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="calculator.calculate">احسب التكلفة</button>
+          </form>
+          <div class="calculator__results" id="calcResults">
+            <div class="result-card">
+              <span class="result-card__label" data-i18n="calculator.totalArea">إجمالي المساحة</span>
+              <span class="result-card__value" id="resultArea">—</span>
+              <span class="result-card__unit" data-i18n="calculator.sqm">م²</span>
+            </div>
+            <div class="result-card result-card--highlight">
+              <p class="result-card__cost-line" id="resultCostLine">—</p>
+            </div>
+            <button type="button" class="btn btn--whatsapp btn--full" id="calcWhatsapp" disabled data-i18n="calculator.whatsapp">أرسل التقدير عبر واتساب</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking / Quote Request -->
+    <section class="section section--alt" id="booking">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="booking.tag">اطلب عرض سعر</span>
+          <h2 class="section__title" data-i18n="booking.title">طلب عرض سعر أو معاينة</h2>
+          <p class="section__desc" data-i18n="booking.desc">املأ النموذج وسنتواصل معك لتأكيد طلبك.</p>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookName" data-i18n="booking.name">الاسم الكامل</label>
+              <input type="text" id="bookName" required>
+            </div>
+            <div class="form-group">
+              <label for="bookPhone" data-i18n="booking.phone">رقم الهاتف</label>
+              <input type="tel" id="bookPhone" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookCity" data-i18n="booking.city">المدينة</label>
+              <input type="text" id="bookCity" required>
+            </div>
+            <div class="form-group">
+              <label for="bookProperty" data-i18n="booking.propertyType">نوع العقار</label>
+              <select id="bookProperty" required>
+                <option value="" data-i18n="booking.selectProperty">اختر نوع العقار</option>
+                <option value="villa" data-i18n="booking.villa">فيلا</option>
+                <option value="apartment" data-i18n="booking.apartment">شقة</option>
+                <option value="building" data-i18n="booking.building">عمارة</option>
+                <option value="commercial" data-i18n="booking.commercial">تجاري</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookArea" data-i18n="booking.area">المساحة التقريبية (م²)</label>
+              <input type="number" id="bookArea" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="bookDate" data-i18n="booking.date">التاريخ المفضل</label>
+              <input type="date" id="bookDate" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bookImage" data-i18n="booking.image">صورة الواجهة (اختياري)</label>
+            <div class="file-upload">
+              <input type="file" id="bookImage" accept="image/*">
+              <span class="file-upload__label" data-i18n="booking.imageHint">اسحب الصورة أو انقر للاختيار</span>
+              <span class="file-upload__name" id="fileName"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bookNotes" data-i18n="booking.notes">ملاحظات إضافية</label>
+            <textarea id="bookNotes" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" data-i18n="booking.submit">إرسال عبر واتساب</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="faq.tag">أسئلة شائعة</span>
+          <h2 class="section__title" data-i18n="faq.title">كل ما تريد معرفته</h2>
+          <p class="section__desc" data-i18n="faq.desc">إجابات على أكثر الأسئلة شيوعاً حول منتجاتنا.</p>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="contact.tag">تواصل معنا</span>
+          <h2 class="section__title" data-i18n="contact.title">نحن هنا لمساعدتك</h2>
+          <p class="section__desc" data-i18n="contact.desc">تواصل معنا عبر أي من القنوات التالية.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" id="contactInfo"></div>
+          <!-- Call Us + WhatsApp — rendered from COMPANY.phones -->
+          <div class="contact-channels" id="contactChannels"></div>
+          <div class="contact-cards">
+            <a href="mailto:info@almasria-int.com" class="contact-card">
+              <span class="contact-card__icon" aria-hidden="true">✉️</span>
+              <span class="contact-card__label" data-i18n="contact.email">البريد الإلكتروني</span>
+              <span class="contact-card__value">info@almasria-int.com</span>
+            </a>
+          </div>
+          <div class="contact-cta">
+            <a href="#booking" class="btn btn--primary" data-i18n="contact.btnQuote">اطلب عرض سعر</a>
+            <a href="#" class="btn btn--whatsapp" id="contactWhatsapp" data-i18n="contact.btnContactNow">تواصل معنا الآن</a>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder" id="contactMap"></div>
+          </div>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__contacts" id="footerContacts"></div>
+      <p class="footer__copy" data-i18n="footer.copy">© 2026 المصرية الدولية. جميع الحقوق محفوظة.</p>
+      <p class="footer__tagline" data-i18n="slogan">تميز بلا حدود</p>
+    </div>
+  </footer>
+
+  <!-- Floating contact menu — Call & WhatsApp for both numbers -->
+  <div class="contact-fab" id="contactFab">
+    <div class="contact-fab__menu" id="contactFabMenu" hidden>
+      <div class="contact-fab__items" id="contactFabItems"></div>
+    </div>
+    <button type="button" class="contact-fab__toggle" id="contactFabToggle" aria-expanded="false" aria-controls="contactFabMenu" aria-label="Contact options">
+      <svg class="contact-fab__icon contact-fab__icon--open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <svg class="contact-fab__icon contact-fab__icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
